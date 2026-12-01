@@ -5,7 +5,7 @@ import { RegisterForm } from "@/components/RegisterForm";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { BreadcrumbSchema } from "@/components/StructuredData";
-import { ADDRESS, PROJECT, SITE_URL } from "@/lib/project";
+import { ADDRESS, SITE_URL } from "@/lib/project";
 
 export const metadata: Metadata = {
   title: "Location & Amenity Map — Mayfield & Chinguacousy, Caledon",
@@ -57,10 +57,10 @@ export default function LocationPage() {
               Orchard Park Location: Mayfield Road & Chinguacousy Road, Caledon
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/85">
-              Review Caivan Communities’ official November 24, 2026 Amenity Map
-              showing 100+ parks, conservation areas, grocery stores, schools,
-              recreation centres, healthcare facilities, Highway 410, GO Train
-              access, and the planned Future Highway 413 corridor.
+              Caivan’s November 2026 amenity map shows the Orchard Park
+              area on both sides of Mayfield Road. Use it to find the
+              station, shops and parks you’d actually visit, then try those
+              routes in person.
             </p>
             <div className="mt-7 flex flex-wrap gap-4">
               <a
@@ -90,44 +90,68 @@ export default function LocationPage() {
           </div>
         </section>
 
+        <section aria-labelledby="caledon-resale" className="border-b border-orchard/15 py-14 sm:py-16">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8">
+            <h2 id="caledon-resale" className="max-w-3xl font-serif text-3xl font-semibold text-ink sm:text-4xl">
+              What homes are selling for across Caledon
+            </h2>
+            <p className="mt-4 max-w-3xl text-base leading-relaxed text-muted">
+              In October 2026, 74 homes sold across the Town of Caledon
+              through TRREB’s MLS® system. The median sale price was
+              $982,500 and the average was $1,129,312. Those figures cover
+              all home types across the town.
+            </p>
+            <p className="mt-3 max-w-3xl text-base leading-relaxed text-muted">
+              If you’re deciding whether to wait for Orchard Park, compare
+              recent sales of the same type of home near Mayfield Road with
+              Caivan’s quote once it’s available. Include any upgrades you’d
+              pay for and the time you’d spend waiting to move in.
+            </p>
+            <p className="mt-3 text-xs text-muted">
+              Toronto Regional Real Estate Board, <cite>Market Watch</cite>,
+              October 2026, all home types.
+            </p>
+          </div>
+        </section>
+
         {/* Commute & Registration */}
         <section className="py-16 sm:py-20">
           <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[1fr_0.95fr] lg:items-start">
             <div className="space-y-6">
-              <p className="eyebrow text-orchard">Neighbourhood Due Diligence</p>
               <h2 className="font-serif text-4xl font-semibold text-ink">
-                How to evaluate South Caledon before release day.
+                Try your weekday route from Mayfield and Chinguacousy
               </h2>
               <p className="text-base leading-relaxed text-muted">
-                Because {PROJECT.longName} sits directly on the Caledon side of
-                Mayfield Road along Chinguacousy Road, residents enjoy a rare
-                hybrid: Caledon’s low-density natural setting and Escarpment
-                recreation to the north, paired with Mount Pleasant GO, Longo’s,
-                Fortinos, FreshCo, Walmart Supercentre, and Brampton Civic
-                Hospital immediately south.
+                Start at the intersection around the time you’d leave for
+                work. If you take the train, try the drive to Mount Pleasant GO
+                at 1600 Bovaird Drive West in Brampton. Include time to park
+                and get to the platform. If you usually drive, time the trip
+                from Mayfield Road to your usual Highway 410 entrance.
               </p>
               <ul className="space-y-3 text-sm text-muted">
-                <li className="flex gap-2.5">
-                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-orchard" />
-                  <span>
-                    <strong className="text-ink">Test your weekday commute:</strong>{" "}
-                    Drive Chinguacousy Rd to Mount Pleasant GO or Mayfield Rd to
-                    Highway 410 during peak morning hours before selecting a lot.
-                  </span>
+                <li>
+                  <h3 className="text-base font-semibold text-ink">Run one of your usual errands</h3>
+                  <p className="mt-1">
+                    Try the grocery stop or recreation centre you’d use on a
+                    normal week. Start your timing at Mayfield and Chinguacousy
+                    until you have the address and street access for a specific lot.
+                  </p>
                 </li>
-                <li className="flex gap-2.5">
-                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-orchard" />
-                  <span>
-                    <strong className="text-ink">Verify school boundaries:</strong>{" "}
-                    Confirm assigned public and Catholic schools directly with
-                    PDSB and DPCDSB once lot civic addresses are established.
-                  </span>
+                <li>
+                  <h3 className="text-base font-semibold text-ink">Check the school by street address</h3>
+                  <p className="mt-1">
+                    Use the lot’s civic address once it’s assigned. Ask the
+                    Peel District School Board or the Dufferin-Peel Catholic
+                    District School Board which school serves that address
+                    and whether there’s a bus.
+                  </p>
                 </li>
-                <li className="flex gap-2.5">
-                  <span className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-orchard" />
-                  <span>
-                    <strong className="text-ink">Compare neighboring corridors:</strong>{" "}
-                    Read our guides comparing Orchard Park with{" "}
+                <li>
+                  <h3 className="text-base font-semibold text-ink">Test the same trip from other sites</h3>
+                  <p className="mt-1">
+                    If you’re choosing between Caledon, Brampton and Oakville,
+                    compare the same commute from each location. Our guides
+                    cover{" "}
                     <Link
                       href="/blog/orchard-park-caledon-vs-navera-mayfield-village-brampton"
                       className="font-semibold text-orchard underline"
@@ -142,7 +166,7 @@ export default function LocationPage() {
                       Five Oaks Oakville
                     </Link>
                     .
-                  </span>
+                  </p>
                 </li>
               </ul>
             </div>
@@ -151,7 +175,7 @@ export default function LocationPage() {
               variant="light"
               formName="location"
               heading="Request Site Plan & Release Updates"
-              subheading="Be the first to receive Orchard Park’s site plan, lot release map, and pricing package from Team Arora."
+              subheading="Tell Team Arora what you’d like to see and we’ll follow up as Caivan makes the release documents available."
             />
           </div>
         </section>

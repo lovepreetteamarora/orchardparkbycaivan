@@ -59,9 +59,9 @@ export const POSTS: BlogPost[] = [
   {
     slug: "orchard-park-caledon-by-caivan-complete-buyers-guide",
     title:
-      "Orchard Park Caledon by Caivan: Complete Pre-Construction Buyer’s Guide",
+      "Orchard Park Caledon Buyer’s Guide: Floor Plans, Pricing & Deposits",
     description:
-      "Everything buyers need to know ahead of Caivan’s Orchard Park launch at Mayfield & Chinguacousy in Caledon: Singles & Townhomes, location advantages, and release prep.",
+      "Compare Orchard Park townhomes and detached homes in Caledon. Learn what to ask about lot pricing, floor plans, deposits and closing dates before you buy.",
     category: "Buyer Guide",
     publishedAt: "2026-12-01",
     modifiedAt: "2026-12-01",
@@ -77,17 +77,17 @@ export const POSTS: BlogPost[] = [
       "Caledon pre-construction townhomes",
     ],
     excerpt:
-      "A practical, fact-checked guide to preparing for Caivan’s upcoming release of Singles and Townhomes near Mayfield Road and Chinguacousy Road in South Caledon.",
+      "What to check on a floor plan, how to compare two lot prices, and what to ask for before signing for a new home near Mayfield and Chinguacousy.",
     body: [
       {
         type: "p",
         content:
-          "Orchard Park by Caivan is one of South Caledon’s most anticipated new master-planned residential releases. Positioned near Mayfield Road and Chinguacousy Road, the community will bring a mix of Single Detached Homes and Townhomes to the sought-after corridor where Caledon’s open green space meets northwest Brampton’s everyday urban infrastructure.",
+          "Caivan is planning townhomes and detached homes at Orchard Park near Mayfield Road and Chinguacousy Road in Caledon. If you already know you want to live near that intersection, use the time before release to decide which rooms you need and when you could realistically move.",
       },
       {
         type: "callout",
-        title: "Verification note (checked December 1, 2026)",
-        text: "Orchard Park is currently in Caivan’s Coming Soon registration phase. Official price sheets, exact lot sizes, floor plan PDFs, deposit schedules, and closing dates have not yet been published by Caivan Communities. Avoid relying on unverified rumours — register for Team Arora’s VIP updates to receive official builder documents the moment they are issued.",
+        title: "Orchard Park release status as of December 1, 2026",
+        text: "Caivan lists Orchard Park as coming soon. Its project page confirms the location and home types and includes an amenity map. The builder’s price list, lot sizes, model plans, deposit schedule and closing dates are still pending.",
       },
       {
         type: "h2",
@@ -104,7 +104,7 @@ export const POSTS: BlogPost[] = [
           ["Municipality", "Town of Caledon, Peel Region, Ontario"],
           ["Major Intersection", "Mayfield Road & Chinguacousy Road"],
           ["Planned Home Types", "Single Detached Homes & Townhomes"],
-          ["Current Phase", "Coming Soon — VIP Registration Open"],
+          ["Current Phase", "Coming soon. Registration open."],
           [
             "Official Builder Resource",
             "Caivan Amenity Map published November 24, 2026",
@@ -114,12 +114,15 @@ export const POSTS: BlogPost[] = [
       {
         type: "h2",
         id: "why-south-caledon",
-        text: "Why South Caledon near Mayfield & Chinguacousy stands out",
+        text: "What’s around Mayfield and Chinguacousy?",
       },
       {
         type: "p",
-        content:
-          "Many GTA families want the breathing room, trail network, and quieter streets of Caledon without adding 30 minutes to every weekday commute. Sitting immediately north of Mayfield Road along Chinguacousy Road solves that trade-off. You live in Caledon, yet groceries at Longo’s Mount Pleasant, FreshCo, Fortinos, and Walmart Supercentre, plus transit on the Kitchener GO Train line and Highway 410, sit just minutes south.",
+        content: [
+          { text: "If you work outside Caledon, try setting off from Mayfield and Chinguacousy on a weekday morning. The drive to Mount Pleasant GO is only one part of a train commute, so include the time to park, catch the train and get from your stop to work. Use " },
+          { text: "the Orchard Park amenity map", href: "/location" },
+          { text: " to pick a second stop you’re likely to make every week." },
+        ],
       },
       {
         type: "image",
@@ -138,28 +141,50 @@ export const POSTS: BlogPost[] = [
       {
         type: "p",
         content:
-          "Before Caivan opens its first release, clarify which product type matches your household budget and five-year living plan. First-release allocations often move quickly once price sheets are distributed, so deciding your must-haves in advance keeps you from rushing.",
+          "Start with a room or feature you know you need. If you both work from home, try finding two places for desks on the plan without taking over a bedroom someone already needs. If outdoor space matters, ask for the lot drawing as well as the floor plan.",
       },
       {
         type: "ul",
         items: [
-          "Choose a Townhome if your priority is attaining new construction in Caledon at a lower total purchase price and deposit commitment, with modern open-concept living and lower exterior maintenance.",
-          "Choose a Single Detached Home if you need 4+ bedrooms, a double-car garage, full backyard privacy, or potential multi-generational flexibility (such as a main-floor suite or separate entrance, if offered in Caivan’s plans).",
-          "Check square-footage footnotes carefully once plans are released: in some recent Caivan GTA releases, advertised area totals include finished lower-level recreation space. Always compare above-grade area separately.",
+          "On a townhome plan, check the route from parking to the kitchen, where the laundry sits and how much outdoor space comes with the home.",
+          "For a detached home, check how much of the lot the house and driveway take up. Ask which floor plan and exterior can be built on that lot.",
+          "Compare the above-ground living area and finished basement area separately if both are listed. Two plans with the same total square footage can put the space on different floors.",
+        ],
+      },
+      {
+        type: "h2",
+        id: "read-the-price-list",
+        text: "How to read the Orchard Park price list",
+      },
+      {
+        type: "p",
+        content:
+          "Start with a written quote for the home you’d actually buy. If you’re comparing two houses with the same plan, ask for the price with each lot premium included. Ask which extras are included in each quote and whether any incentive has a deadline or other condition.",
+      },
+      {
+        type: "p",
+        content:
+          "When you have a front-runner, ask for two more documents. Use the finishes schedule to check whether the items you saw in a rendering are standard or optional. Use the deposit schedule to work out how much cash you need on each date. If you’re planning to fund part of the purchase with the sale of your current home, compare that schedule with when you expect the proceeds.",
+      },
+      {
+        type: "p",
+        content: [
+          { text: "If an existing home is also on your list, use " },
+          { text: "the Caledon resale figures", href: "/location#caledon-resale" },
+          { text: " for context, then compare recent sales for the same home type and area." },
         ],
       },
       {
         type: "h2",
         id: "how-to-prepare",
-        text: "Five steps to prepare before Orchard Park launches",
+        text: "What to do before you sign",
       },
       {
         type: "ul",
         items: [
-          "Secure a written mortgage pre-approval that models closing two to three years ahead, rather than only looking at today’s promotional rate.",
-          "Map your liquid deposit funds: Ontario low-rise pre-construction deposits are paid in staged instalments during the first 180 to 390 days after signing.",
-          "Decide your top three non-negotiables (lot orientation, garage size, bedroom count, basement ceiling height, or school/transit proximity).",
-          "Line up an Ontario real estate lawyer experienced in pre-construction low-rise Agreements of Purchase and Sale (APS) — remember freehold homes do not automatically carry the statutory 10-day condo cooling-off period unless written into a conditional clause.",
+          "Ask your lender how long a pre-approval or rate hold lasts and what will need to be checked again before closing.",
+          "Choose a short list of must-haves and ask for them in writing. For instance, if a second car has to fit, ask for the garage and driveway dimensions.",
+          "Have an Ontario real estate lawyer review the purchase agreement. Ask them to explain the closing dates, what could change and which costs show up at closing.",
           [
             { text: "Compare Orchard Park against already-released Caivan communities like " },
             {
@@ -174,7 +199,7 @@ export const POSTS: BlogPost[] = [
               external: true,
             },
             {
-              text: " so you understand how Caivan structures deposits, options, and closing windows.",
+              text: " to see how release packages can differ even when the builder is the same.",
             },
           ],
         ],
@@ -182,21 +207,14 @@ export const POSTS: BlogPost[] = [
       {
         type: "h2",
         id: "next-step",
-        text: "How to get VIP access to Orchard Park floor plans and pricing",
+        text: "How to request Orchard Park floor plans and pricing",
       },
       {
         type: "p",
         content: [
-          { text: "Team Arora tracks Caivan’s GTA launches closely. " },
-          { text: "Request Orchard Park floor plans, the price list or site plan", href: "/#buyer-resources" },
-          { text: " or explore our " },
-          {
-            text: "Mayfield & Chinguacousy Location & Amenity Map guide",
-            href: "/location",
-          },
-          {
-            text: " so you are ready with clear, written comparisons the day Orchard Park opens for sales.",
-          },
+          { text: "Choose the " },
+          { text: "Orchard Park documents you want to see", href: "/#buyer-resources" },
+          { text: " and leave your contact details. Team Arora will follow up when the requested information becomes available." },
         ],
       },
     ],

@@ -103,7 +103,6 @@ export interface HomeCollectionPreview {
   name: string;
   headline: string;
   description: string;
-  idealFor: string;
   highlights: string[];
   interestValue: string;
 }
@@ -113,15 +112,13 @@ export const HOME_COLLECTIONS: HomeCollectionPreview[] = [
     id: "townhomes",
     badge: "Coming Soon · Townhomes",
     name: "Orchard Park Townhomes",
-    headline: "Thoughtfully planned townhomes for modern family routines",
+    headline: "Look at how the space is laid out",
     description:
-      "Caivan’s townhome offering at Orchard Park is designed for first-time buyers, growing families, and downsizers seeking attainable entry into South Caledon without leaving Peel Region’s amenities behind.",
-    idealFor:
-      "First-time buyers, young families, and commuters along Hwy 410 & Mount Pleasant GO",
+      "When the townhome drawings come out, check which floor the bedrooms and laundry are on. Then look at the width of the main living area. If you already own a sofa or dining table you’d like to keep, compare its dimensions with the drawing.",
     highlights: [
-      "Contemporary streetscapes framed by parks, trails, and community green space",
-      "Open-concept main living areas tailored for everyday dining and entertaining",
-      "Register to receive exact townhome formats, floor plans, and deposit milestones upon release",
+      "Check the room sizes and where stairs take up space.",
+      "Ask how many parking spaces come with the model and what outdoor space belongs to the home.",
+      "Confirm the ownership type and any fees for shared areas.",
     ],
     interestValue: "Townhomes",
   },
@@ -129,40 +126,34 @@ export const HOME_COLLECTIONS: HomeCollectionPreview[] = [
     id: "singles",
     badge: "Coming Soon · Single Detached",
     name: "Orchard Park Single Detached Homes",
-    headline: "Expansive detached residences with room to grow",
+    headline: "Read the floor plan alongside the lot drawing",
     description:
-      "For households prioritizing private yards, generous bedroom counts, and flexible home-office or multi-generational layouts, Orchard Park’s single detached collection brings classic Caledon space right to the Mayfield corridor.",
-    idealFor:
-      "Move-up buyers, multi-generational households, and families seeking full detached space",
+      "If you need a usable backyard or room for a home office, check the model and lot together. Two lots with the same frontage can leave you with different yard depths, driveway slopes and views from the back of the house.",
     highlights: [
-      "Architectural diversity combining brick, stone, and modern elevations",
-      "Designed around Orchard Park’s central pond, walking paths, and open Caledon views",
-      "Register to receive lot widths, model drawings, and builder incentives as soon as released",
+      "Check how much of the advertised floor area is above ground.",
+      "Ask about the usable yard and driveways on the lots you’re considering.",
+      "Confirm which elevations and layout options are available on your lot.",
     ],
     interestValue: "Single Detached Homes",
   },
 ];
 
-export const BUYER_PILLARS = [
+export const RELEASE_CHECKLIST = [
   {
-    eyebrow: "01 · Border Convenience",
-    title: "Caledon calm, Brampton convenience",
-    body: "Positioned right at Mayfield Road and Chinguacousy Road, Orchard Park sits on the quiet Caledon side of the border while keeping Longo’s Mount Pleasant, FreshCo, Walmart Supercentre, and Brampton Civic Hospital minutes away.",
+    title: "The price for your lot",
+    body: "Ask for a written quote that names the model and lot. Check whether it includes a lot premium, how taxes are treated and what you’d have to do to qualify for any incentive.",
   },
   {
-    eyebrow: "02 · Parks & Conservation",
-    title: "Surrounded by Peel’s greenbelt",
-    body: "From the landscaped pond and walking trails illustrated right inside Orchard Park to Heart Lake Conservation Park, Silver Creek Conservation Area, Caledon Badlands, and Forks of the Credit Provincial Park.",
+    title: "When deposits are due",
+    body: "Put the first deposit and each later payment on a calendar. Caivan sets the schedule for each community. Check when your funds will be available, especially if some are tied up in a home you plan to sell.",
   },
   {
-    eyebrow: "03 · Regional Connectivity",
-    title: "Built for GTA commuters",
-    body: "Direct connections via Chinguacousy Rd, Hurontario St (Hwy 10), Highway 410, Highway 407, the Kitchener GO Train line (Mount Pleasant GO & Brampton GO), and the planned Future Highway 413 corridor nearby.",
+    title: "What comes standard",
+    body: "Read the finishes schedule for your model. If you’re counting on a finished basement, a side entrance or a particular kitchen layout, ask for the option and its cost in writing.",
   },
   {
-    eyebrow: "04 · Trusted Builder",
-    title: "Caivan’s integrated design approach",
-    body: "Caivan Communities pairs land planning, in-house architectural engineering (ABIC), and its curated Design Studio across GTA communities including Five Oaks in Oakville, Aura at Lakeview Village, Summer Valley, Oak Valley, and Arbor West.",
+    title: "Closing dates and costs",
+    body: "Ask your lawyer to explain the dates and closing adjustments in the agreement. If you’re timing the move around a lease or another sale, work out what a delay would cost you.",
   },
 ] as const;
 
@@ -388,7 +379,15 @@ export const FAQ = [
   },
   {
     q: "Are Orchard Park prices, floor plans, and deposit structures available yet?",
-    a: "Orchard Park is currently in its Coming Soon registration stage, and Caivan has not yet publicly published official price sheets, floor plan packages, or deposit schedules. Registering with Team Arora places you on our VIP notification list so you receive official pricing, floor plans, and builder incentives as soon as they are released.",
+    a: "Caivan lists Orchard Park as coming soon. Its project page has an amenity map and a registration form. The price list, floor plans and deposit schedule are still pending. Once you have a price sheet, ask for a quote for the exact model and lot you want.",
+  },
+  {
+    q: "Are Orchard Park townhomes freehold?",
+    a: "Caivan’s public Orchard Park page lists townhomes and singles. It does not state the townhome ownership terms. Ask what land and outdoor space come with the home, who looks after any shared areas, and whether there are fees.",
+  },
+  {
+    q: "When will Orchard Park homes close?",
+    a: "Caivan hasn’t published a closing date on the Orchard Park project page. Ask for the expected date for the home you’re considering, then have your lawyer explain the dates and delay terms in the purchase agreement.",
   },
   {
     q: "How close is Orchard Park to Highway 410, Future Highway 413, and GO Transit?",

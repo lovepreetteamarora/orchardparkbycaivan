@@ -12,12 +12,12 @@ import { TrackedPhoneLink } from "@/components/TrackedPhoneLink";
 import { POSTS } from "@/lib/posts";
 import {
   ADDRESS,
-  BUYER_PILLARS,
   CONTACT,
   DATES,
   HOME_COLLECTIONS,
   KEY_FACTS,
   PROJECT,
+  RELEASE_CHECKLIST,
   RELATED_COMMUNITIES,
 } from "@/lib/project";
 
@@ -64,10 +64,10 @@ export default function HomePage() {
               </p>
 
               <p className="mt-4 max-w-xl text-base leading-relaxed text-white/85">
-                Welcome to Orchard Park — a thoughtfully designed new Caivan
-                community in South Caledon built for modern family living, with
-                parkland trails, a landscaped pond, and everyday convenience at
-                your doorstep.
+                Caivan is taking registrations for the first release. If
+                you’re deciding between a townhome and a detached home, start
+                with the neighbourhood map and the questions to ask when
+                floor plans and pricing come out.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -130,9 +130,8 @@ export default function HomePage() {
         <section id="overview" className="py-20 sm:py-24">
           <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
             <div>
-              <p className="eyebrow text-orchard">Discover Orchard Park</p>
               <h2 className="mt-3 font-serif text-4xl font-semibold leading-[1.06] text-ink sm:text-5xl lg:text-6xl">
-                Room for the things that matter most.
+                New homes in South Caledon
               </h2>
               <p className="mt-5 text-sm text-muted">
                 Checked against Caivan’s official Orchard Park release page on{" "}
@@ -142,27 +141,21 @@ export default function HomePage() {
 
             <div className="space-y-5">
               <p className="font-serif text-2xl leading-relaxed text-ink sm:text-3xl">
-                Open skies, winding trails, and quiet South Caledon streets —
-                just across Mayfield Road from Brampton’s shops, transit, and
-                everyday essentials.
+                Start at Mayfield and Chinguacousy. That’s the intersection
+                Caivan gives for Orchard Park.
               </p>
               <p className="text-base leading-relaxed text-muted">
-                <strong>Orchard Park by Caivan</strong> brings a brand-new
-                master-planned community of{" "}
-                <strong>Single Detached Homes and Townhomes</strong> to{" "}
-                {ADDRESS.intersection} in Caledon. Designed around green space
-                and a scenic stormwater pond with multi-use trails, the
-                neighbourhood offers families space to settle in for the long
-                term while staying connected to Highway 410, Mount Pleasant GO,
-                and the planned Future Highway 413 corridor.
+                Mayfield Road runs along the Brampton boundary here. If most of
+                your errands are already in northwest Brampton, you can try
+                your usual grocery run or drive to Mount Pleasant GO from
+                the intersection before you start comparing plans.
               </p>
               <p className="text-base leading-relaxed text-muted">
-                Because Caivan has not yet published Orchard Park’s first
-                official price list or floor-plan portfolio, early registration
-                is the smartest step you can take. Registering with{" "}
-                <strong>{CONTACT.team}</strong> gives you independent buyer
-                representation, objective side-by-side comparisons across Peel
-                and Halton, and immediate release-day notifications.
+                Caivan is taking registrations and lists the community as
+                coming soon. Once the first release is out, compare the plans
+                and prices for the homes that fit your needs. If you’re also
+                looking at homes that are already selling, check when each
+                one could close and how much cash you’d need before then.
               </p>
               <div className="flex flex-wrap gap-6 pt-2">
                 <a
@@ -193,14 +186,12 @@ export default function HomePage() {
           />
           <div className="relative mx-auto flex min-h-[460px] max-w-7xl items-end px-5 py-10 sm:min-h-[540px] sm:px-8">
             <div className="max-w-lg rounded-sm bg-orchard/95 p-7 text-white shadow-2xl backdrop-blur-sm sm:p-10">
-              <p className="eyebrow text-lime">Modern Caledon Living</p>
               <h2 className="mt-2 font-serif text-3xl font-semibold leading-tight sm:text-4xl">
-                A new South Caledon neighbourhood shaped by nature.
+                The pond and paths in Caivan’s concept
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-white/90">
-                Weekend bike rides, conservation trails at Heart Lake and Forks
-                of the Credit, and family-friendly parks right outside your
-                front door.
+                If being near the pond matters to you, ask to see the lot
+                and the nearest path entrance on the release site plan.
               </p>
               <p className="mt-4 text-[11px] text-sage">
                 Artwork © Caivan Communities · Orchard Park Caledon concept.
@@ -214,15 +205,14 @@ export default function HomePage() {
           <div className="mx-auto max-w-7xl px-5 sm:px-8">
             <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
               <div>
-                <p className="eyebrow text-orchard">Planned Home Collections</p>
                 <h2 className="mt-2 font-serif text-4xl font-semibold leading-tight text-ink sm:text-5xl">
-                  Singles & Townhomes coming soon to Orchard Park.
+                  Townhomes and detached homes at Orchard Park
                 </h2>
               </div>
               <p className="max-w-md text-sm leading-relaxed text-muted">
-                Exact model names, lot frontages, square footages, and starting
-                prices will be announced at Caivan’s first release. Choose your
-                preferred format below to get notified first.
+                Both home types are planned for Orchard Park. Once Caivan
+                releases the drawings, use the room dimensions and lot details
+                to see which homes fit your day-to-day routine.
               </p>
             </div>
 
@@ -246,14 +236,7 @@ export default function HomePage() {
                       {col.description}
                     </p>
 
-                    <div className="mt-6 border-t border-orchard/15 pt-5">
-                      <p className="eyebrow text-orchard">Best Suited For</p>
-                      <p className="mt-1 text-sm font-medium text-ink">
-                        {col.idealFor}
-                      </p>
-                    </div>
-
-                    <ul className="mt-5 space-y-2.5">
+                    <ul className="mt-6 space-y-2.5 border-t border-orchard/15 pt-5">
                       {col.highlights.map((item) => (
                         <li
                           key={item}
@@ -286,32 +269,35 @@ export default function HomePage() {
 
         <BuyerResources />
 
-        {/* -------------------------------------------- Why Orchard Park Pillars */}
-        <section className="py-20 sm:py-24">
+        {/* -------------------------------------------- Release checklist */}
+        <section id="release-checklist" aria-labelledby="release-checklist-heading" className="py-20 sm:py-24">
           <div className="mx-auto max-w-7xl px-5 sm:px-8">
             <div className="max-w-2xl">
-              <p className="eyebrow text-orchard">Why Caledon Buyers Are Watching</p>
-              <h2 className="mt-2 font-serif text-4xl font-semibold leading-tight text-ink sm:text-5xl">
-                Four reasons Orchard Park stands out in Peel Region.
+              <h2 id="release-checklist-heading" className="font-serif text-4xl font-semibold leading-tight text-ink sm:text-5xl">
+                What to check when Orchard Park pricing comes out
               </h2>
+              <p className="mt-4 text-base leading-relaxed text-muted">
+                Pick a model and a lot you’d consider buying. Use that same
+                home when you ask for the price, payment dates and list of
+                included finishes.
+              </p>
             </div>
 
-            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-              {BUYER_PILLARS.map((pillar) => (
-                <div
-                  key={pillar.eyebrow}
+            <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {RELEASE_CHECKLIST.map((item) => (
+                <li
+                  key={item.title}
                   className="rounded-sm border-t-4 border-orchard bg-white p-6 shadow-sm"
                 >
-                  <p className="eyebrow text-orchard">{pillar.eyebrow}</p>
-                  <h3 className="mt-3 font-serif text-2xl font-semibold text-ink">
-                    {pillar.title}
+                  <h3 className="font-serif text-2xl font-semibold text-ink">
+                    {item.title}
                   </h3>
                   <p className="mt-3 text-sm leading-relaxed text-muted">
-                    {pillar.body}
+                    {item.body}
                   </p>
-                </div>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         </section>
 
