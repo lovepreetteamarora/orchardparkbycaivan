@@ -117,6 +117,7 @@ export default function RootLayout({
   return (
     <html
       lang="en-CA"
+      data-scroll-behavior="smooth"
       className={`${jakarta.variable} ${cormorant.variable}`}
     >
       <body className="min-h-screen bg-paper text-ink antialiased">

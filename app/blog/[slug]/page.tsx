@@ -134,10 +134,16 @@ function renderBlock(block: PostBlock, idx: number) {
       return (
         <div
           key={idx}
+          role="region"
+          tabIndex={0}
+          aria-labelledby={`article-table-caption-${idx}`}
           className="my-7 overflow-x-auto rounded-sm border border-orchard/20 bg-white"
         >
           <table className="w-full min-w-[540px] border-collapse text-left text-sm">
-            <caption className="border-b border-orchard/15 bg-mist/70 px-4 py-3 text-left text-xs font-semibold text-muted">
+            <caption
+              id={`article-table-caption-${idx}`}
+              className="border-b border-orchard/15 bg-mist/70 px-4 py-3 text-left text-xs font-semibold text-muted"
+            >
               {block.caption}
             </caption>
             <thead className="bg-canopy text-white">
@@ -254,7 +260,7 @@ export default async function BlogPostPage({
 
         {/* Article Body + Sticky Sidebar */}
         <section className="py-14 sm:py-16">
-          <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[minmax(0,1fr)_380px] lg:items-start">
+          <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-[minmax(0,1fr)_380px] lg:items-start">
             <article className="article-prose max-w-3xl">
               <div className="mb-8 overflow-hidden rounded-sm border border-orchard/15 bg-mist">
                 <Image
